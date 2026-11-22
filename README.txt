@@ -16,8 +16,9 @@ Published files:
   assets/notebook-menu-preview.png Spoiler-free notebook-menu illustration
   .nojekyll                        Serve these prebuilt files without Jekyll
 
-Based on the Neveldam update dated 17 October 2026. This does not confirm
-that a particular game server has installed that update.
+Guide updated 22 November 2026, based on the audited Neveldam release
+of 14 November 2026. Updating this website does not install puzzle changes
+on a game server.
 
 Report issues to NeveldamPuzzle@gmail.com. Include your difficulty, room,
 the command you sent and the response. Do not include account credentials

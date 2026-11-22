@@ -1,6 +1,6 @@
 Neveldam: Optional Hints
 
-Draft for review · 21 October 2026
+Updated 22 November 2026 · Expert chronology and ledger edition
 
 OPTIONAL HINTS — stop reading whenever you’ve had enough help. All the hints are visible in this text version. In the HTML version, you can open them one at a time.
 
@@ -9,13 +9,13 @@ Sometimes you just need a nudge. Start with the first hint for the part of the c
 Identifying the people
 
 Level 1
-One feature might fit several people. Keep the visitor’s clues separate from the victim’s, and make a list of everyone who still fits each set.
+The real visitor identified through PURSUIT NOTEBOOK is the person you enter with SUSPECT; IDENTITY NOTEBOOK follows the victim. Keep the two sets of observations separate, and reopen the relevant notebook just before following that trail. An alleged or invented visitor in a disputed record is not an independent identification. An unread dossier cannot rule anyone out: read the independent dossiers before settling on a name.
 
 Level 2
 As you get another observation, check it against the same list. You’re looking for someone who fits all the details, not a different person for each detail.
 
 Level 3
-If more than one person still fits, return to the notebook for that trail and follow another lead. You need an observation from a separate source; rereading the same one won’t narrow the list any further.
+If more than one person still fits, reopen the relevant notebook and follow its next reference. Simply rereading a completed paper does not add evidence. A later reference can send you back to the same office or paper with a new endorsement, especially in Expert; that visit can add a new observation.
 
 Finding the room
 
@@ -28,27 +28,27 @@ Compare what the witnesses recorded with the furnishings you’ve examined. Does
 Level 3
 The filing colours and administrative clock entries don’t identify the room. Go back to the independent observations, including any limits on what each witness could see.
 
-Making sense of the times
+Times and journeys
 
 Level 1
-Before you start calculating, note what happened at each time and which clock or record it came from.
+Two papers can give different clock readings for the same encounter. First work out which clock each entry uses. Assisted and Detective do not require an encounter-time ledger entry.
 
 Level 2
-Is that entry an arrival, a departure or something else? And do the clocks agree? Check both before putting the times together.
+On Expert, use the signed clock comparison to translate the arrival entry into observatory time. Keep that corrected time separate from the minimum journey and each person’s checkpoint record.
 
 Level 3
-The survey gives one-way walking times. Does the account you’re testing need a journey out, a journey back, or both? One journey time may not cover the whole absence.
+Test whether each plausible person could reach the meeting by the corrected time, using the measured journey and signed checkpoint entries. Enter the encounter’s observatory time with TIME <HH:MM>. In Assisted and Detective, the older district registers and bellbooks are optional; their filing districts don’t identify the murder scene.
 
 Working out the method and weapon
 
 Level 1
-A doctor may tell you what could have caused the death without identifying the object used. Pay attention to what the reports rule out as well.
+A doctor may tell you what could have caused the death without identifying the object used. Pay attention to what the reports rule out as well. EXAMINE REPORT (or READ REPORT) at Watson’s office and READ CATALOGUE at The Evidence Comparison Room are separate required reads; consultations and drawer examinations do not replace them.
 
 Level 2
 When you have the specimen report, compare both its material signature and its recorded detail with the catalogue. Matching just one may leave several possibilities.
 
 Level 3
-Keep the two questions separate: how did the victim die, and which object fits the physical evidence? If you can’t read the specimen report yet, finish the steps needed to open it.
+Keep the two questions separate: how did the victim die, and which object fits the physical evidence? Once you identify the object, use its short article key with WEAPON, not its drawer name. If you can’t read the specimen report yet, finish the steps needed to open it.
 
 Finding the right letter
 
@@ -70,6 +70,6 @@ Level 2
 Each account relies on the same alleged trick appearing in two named records. Check those specific details against the independent originals. Finding something similar elsewhere doesn’t prove this account.
 
 Level 3
-If an original contradicts either detail the explanation depends on, the explanation doesn’t hold up. Keep track of the comparisons and originals you’ve read, and return to the final counterfoil once you have enough evidence to check the account.
+If an original contradicts either detail the explanation depends on, the explanation doesn’t hold up. When two wrappers survive, the final counterfoil separates the witnessed encounter from the earlier demonstration. EVIDENCE takes the wrapper carrying the witnessed encounter reference, not the demonstration sheet.
 
-Draft for review, based on the Neveldam update dated 17 October 2026. Your server may not have that update yet. This guide doesn’t include a solution or instructions for an automated solver.
+Updated 22 November 2026 for Neveldam’s chronology and ledger rules. The command reference leaves the answers to your own investigation.

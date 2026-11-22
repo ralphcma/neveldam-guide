@@ -2,7 +2,7 @@ Neveldam: A Player’s Field Guide
 
 A guide to the investigation, without giving away the answers.
 
-Draft for review · 21 October 2026
+Updated 22 November 2026 · Expert chronology and ledger edition
 
 Holmes has asked you to look into a death in Neveldam. The accounts don’t quite add up, and someone is trying to steer you in the wrong direction. Here’s some help getting started, following your leads and keeping track of the evidence.
 
@@ -19,7 +19,7 @@ If you don’t already have a case open, entering 221B starts one automatically.
 
 4. Use LEADS NOTEBOOK for your first leads. From the Sitting Room, go east to The Consulting Table, then east again to The Identification Archive. READ CARDS lists the people in the case; EXAMINE <surname> opens a person’s dossier.
 
-5. Choose either the visitor’s or the victim’s trail. Visit the person named in your notebook and read the papers they direct you to. Check that notebook again whenever you need your next lead.
+5. Choose the visitor’s or victim’s trail. The first entry names a starting contact, not the paper’s location. Go to that person and use follow <surname> to present your receipt. Then travel to the office named in the reply and read the paper there. Check the same notebook for your next lead.
 
 Starting a new case: Detective
     DIFFICULTY DETECTIVE
@@ -27,9 +27,11 @@ Starting a new case: Detective
     READ NOTEBOOK
     LEADS NOTEBOOK
 
-Send one command at a time. In examples such as <surname> or <paper>, use the name shown in your case and leave out the angle brackets.
+Send one command at a time. In examples such as <surname> or <paper>, use the name shown in your case and leave out the angle brackets. EX also records evidence wherever EXAMINE is shown.
 
 If you’ve just closed a case in the Sitting Room, choose your next difficulty there and type BEGIN DOCKET. You don’t need to leave and re-enter.
+
+The documented short names work in lowercase, uppercase or mixed case: read exhibits and READ EXHIBITS open the same index. Full names work too.
 
 2. Choosing a difficulty
 
@@ -42,19 +44,25 @@ What changes: The default. Follow the paper trails and collect independent witne
 Mode: Expert
 What changes: More people share the same identifying features, so you may need extra observations to tell them apart. Witnesses follow their usual rounds.
 
-Check your current difficulty with DIFFICULTY NOTEBOOK. Meal prices, witness speed and the final verdict rules are the same in every mode. To change difficulty, finish the current case or close it and start another. Closing an unfinished case discards its findings.
+Check your current difficulty with DIFFICULTY NOTEBOOK. Meal prices and witness speed are the same in every mode. Expert adds the clock and journey records and an encounter-time entry to the final reconstruction. To change difficulty, finish the current case or close it and start another. Closing an unfinished case discards its findings.
+
+Expert offers no in-game reasoning hints or observation targets. Its alibi evidence and overlapping medical findings must be combined with the witness descriptions and other originals. Command help remains available.
+
+Expert adds an encounter-time heading to the eight standard answers. Correct the arrival entry using the signed clock certificate and enter the result with TIME <HH:MM> in Holmes's study. The printed entries run from 10:00 to 11:00 in five-minute intervals. The clock comparison, route survey and signed alibis remain part of the evidence. Assisted and Detective keep the eight standard headings.
+
+On Expert, REVIEW LEDGER includes your encounter-time entry. CHECK LEDGER reports a blank time heading without marking the deduction. A time that disagrees with the signed records is rejected at final submission. The closing verdict explains the corrected clock time and the journey constraint used to rule out late arrivals.
 
 3. Finding the right notebook
 
 Think of READ NOTEBOOK as your contents page. Each section points you towards a different part of the case and explains the commands you’ll need. You don’t have to work through them in order; follow whichever lead you’re ready to tackle.
 
 What are you working on?: Identifying the people
-Where to start: LEADS NOTEBOOK, then PURSUIT NOTEBOOK for the visitor or IDENTITY NOTEBOOK for the victim.
+Where to start: LEADS NOTEBOOK, then PURSUIT NOTEBOOK for the real visitor you will name with SUSPECT, or IDENTITY NOTEBOOK for the victim.
 Review your findings: OBSERVATIONS NOTEBOOK
 
 What are you working on?: The meeting place
 Where to start: SETTINGS NOTEBOOK
-Review your findings: ROOMNOTES NOTEBOOK
+Review your findings: ROOMNOTES NOTEBOOK recalls the photograph, cleaning note and delivery record—not your furnishing inspections.
 
 What are you working on?: How the victim died and what was used
 Where to start: CLINICAL NOTEBOOK and EVIDENCE NOTEBOOK
@@ -62,7 +70,7 @@ Review your findings: READ CATALOGUE for the exhibits; MATERIAL NOTEBOOK and REF
 
 What are you working on?: The motive
 Where to start: PAPERS NOTEBOOK; LETTERS NOTEBOOK tells you where the original letters are kept.
-Review your findings: PAPERNOTES NOTEBOOK
+Review your findings: PAPERNOTES NOTEBOOK recalls the four fragment-examination sheets, not the original motive letters.
 
 What are you working on?: How someone tried to mislead you
 Where to start: INQUIRIES NOTEBOOK; RECORDS NOTEBOOK tells you where to find the originals.
@@ -70,7 +78,7 @@ Review your findings: FINDINGS NOTEBOOK for comparisons; RECORDNOTES NOTEBOOK fo
 
 What are you working on?: Times and journeys
 Where to start: TIMING NOTEBOOK and ROUTES NOTEBOOK
-Review your findings: Go back to the records and check where your current trail points next.
+Review your findings: On Expert, read the clock comparison, route survey and signed checkpoint entries, then use them to test possible identities and enter the corrected encounter time. On Assisted and Detective, the older timing records are optional and there is no encounter-time heading.
 
 What are you working on?: Getting somewhere or finding someone
 Where to start: TRAVEL NOTEBOOK, DIRECTORY NOTEBOOK, WITNESSES NOTEBOOK
@@ -85,34 +93,50 @@ The HTML version includes a notebook menu preview, with no case answers shown.
 What the colours mean
 The colours draw your attention to names and useful details. They don’t tell you which account is true. Read the whole passage, including anything the witness couldn’t see or the record leaves uncertain.
 
+DIRECTORY NOTEBOOK lists the eight appointed custodians, not every character. Use WITNESSES NOTEBOOK for the five travelling witnesses and READ CARDS for the identification candidates.
+
+FIELDNOTES NOTEBOOK is another way to read your retained identification observations. The older HOTEL, PRESS, MARKET, WARD and WAREHOUSE notebook chapters are separate references; they do not advance PURSUIT or IDENTITY.
+
 4. Following the evidence
 
 As you investigate, ask yourself: what am I being told, what does the original record actually say, and is there another source that backs it up—or contradicts it? A convincing story still needs checking.
 
 People
-- Start with the dossiers at The Identification Archive. Several people may share a feature, so look for someone who fits all the details you’ve gathered.
+- Read the dossiers at The Identification Archive with EXAMINE <surname>. An unread dossier remains a possible match: ruling someone out requires a recorded detail that disagrees with your observations.
 
-- Keep track of which person you’re investigating. PURSUIT NOTEBOOK follows the visitor; IDENTITY NOTEBOOK follows the victim.
+- PURSUIT NOTEBOOK follows the real visitor: the person you identify from independent observations and eventually name as the murderer with SUSPECT. IDENTITY NOTEBOOK is the separate trail for the person you enter with VICTIM.
 
-- FOLLOW <surname> shows someone your reference; it doesn’t move you to their location. Go to the office they name, read the original with READ <paper>, then check your notebook for the next step.
+- A disputed account may describe an alleged or invented visitor. An arrival in a visitor book or a figure in a photograph is a claim to investigate, not a separate, confirmed identification. Keep those claims separate from the retained visitor observations.
+
+- FOLLOW <surname> presents your selected reference; it does not move you. Reopen PURSUIT NOTEBOOK or IDENTITY NOTEBOOK and pick up at the lead shown. If it says “Starting contact,” visit that contact and use follow <surname>. If it already names a paper and office, go straight there; if it names a witness, find that witness. You do not need to start the reference again.
 
 - OBSERVATIONS NOTEBOOK lets you reread the signed observations you’ve collected. An empty notebook just means you haven’t collected any yet.
+
+- Assisted and Detective show observation totals. Expert hides those counters and asks you to combine witness descriptions with calibrated clock and route evidence.
+
+- New observations add to the earlier ones. A later reference may send you back to the same paper with a new endorsement; that can add a different observation. Rereading an old paper without a new reference doesn’t advance the trail.
+
+- The final available observation gets a short completion message. You may have enough evidence sooner, but if two people still fit every observation, keep following the references. An exhausted trail is not itself a verdict on your deductions.
 
 Place
 - Follow the leads in SETTINGS NOTEBOOK and compare the descriptions the witnesses left in their separate records.
 
-- When you visit a possible room, use EXAMINE FURNISHINGS to record how it’s arranged. ROOMNOTES NOTEBOOK lets you look back over the observations you’ve received.
+- When you visit a possible room, use EXAMINE FURNISHINGS to record how it’s arranged. ROOMNOTES NOTEBOOK recalls the three signed scene papers—the photograph, cleaning note and delivery record. It does not list furnishing inspections, so it can still be empty after you’ve examined a room.
 
 - Remember that a paper can describe somewhere else. The office holding it isn’t necessarily where the meeting happened.
 
 Death and weapon
+- At Watson’s Examination and Analysis Office, use EXAMINE REPORT or READ REPORT to record the opening medical report. This is a separate required read; the seven consultations do not replace it.
+
 - CLINICAL NOTEBOOK lists seven doctors’ reports and tells you where each is kept. Go to the named office and use EXAMINE <surname>. These are medical reports, not the personal dossiers you read at The Identification Archive.
 
-- At the comparison laboratory, EXAMINE EXHIBITS lists the drawers. Examine each one using the name shown, then use READ CATALOGUE whenever you want to look back over the exhibits.
+- At The Evidence Comparison Room, READ EXHIBITS or EXAMINE EXHIBITS lists the drawers. This fixed index is available even without an open case; it does not reveal the contents. Examine all 24 using their displayed names, then use READ CATALOGUE. Reading the catalogue is required separately; examining every drawer does not record that acknowledgement. You can reread it whenever you need to compare the exhibits.
 
-- Before you can read the sealed specimen report, you’ll need all seven medical reports, all 24 exhibit examinations, the room observations and the specimen’s custody trail. MATERIAL NOTEBOOK, DIRECTORY NOTEBOOK and REFERRALS NOTEBOOK will help you follow the paperwork.
+- The sealed specimen needs the exhibit inventory, room observations and material custody trail. Assisted and Detective require the seven consultation originals. On Expert, combine the signed findings until they settle the competing causes; some overlap and one damaged sample is inconclusive. The laboratory does not require every opinion once the method is supported. EXAMINE REPORT and READ CATALOGUE remain separate reads in every mode.
 
-- Once that’s done, return to the laboratory and type EXAMINE SPECIMEN. Compare its material signature and recorded detail with the catalogue. The method of death and the particular object used are two separate answers.
+- Once that’s done, return to The Evidence Comparison Room and type EXAMINE SPECIMEN. Compare its material signature and recorded detail with the catalogue. The method of death and the particular object used are two separate answers.
+
+- To present a custody reference, use MATERIAL <surname> with the custodian named by MATERIAL NOTEBOOK; TALK does not present it. Both MATERIAL de wit and MATERIAL dewit work for Jonas de Wit, as does his full name. ROUTES <surname> works the same way for the survey trail in Assisted and Detective.
 
 Motive
 - Start with PAPERS NOTEBOOK. Use PAPERS <surname> to show a reference to the person holding it, then READ <copy-name> at the desk they send you to.
@@ -120,6 +144,8 @@ Motive
 - LETTERS NOTEBOOK tells you where the original letters are kept. Examine them using their displayed names. PAPERNOTES NOTEBOOK lets you reread what you’ve learned about the torn fragment.
 
 - Look at the physical details of the paper as well as what the letter says. A dispute in the files isn’t necessarily the motive for this death.
+
+- Some originals are kept together. Their office can change between cases; check LETTERS NOTEBOOK rather than relying on an earlier visit.
 
 Deception
 - These accounts offer different explanations of how someone misled the investigation. You’ll need to test them. INQUIRIES NOTEBOOK explains which details each explanation relies on.
@@ -130,8 +156,13 @@ Deception
 
 - After examining the originals and gathering enough comparisons, go to The Casebook Gallery and use COMPARE COUNTERFOIL for the final signed comparison. You don’t have to read every reference to get there.
 
+- If two wrappers survive your comparisons, the counterfoil distinguishes the witnessed encounter from an earlier demonstration. For EVIDENCE, choose the wrapper carrying the witnessed encounter reference, not the earlier demonstration sheet. Use the names in your own case; examples elsewhere are not selected answers.
+
 Do you have to read everything?
 Not always. You may identify a person or rule out an account before following every available lead. The specimen report does have a checklist, though: you’ll need the medical reports, exhibits, room observations and custody trail described above.
+
+Clock records depend on your difficulty
+On Expert, TIMING NOTEBOOK and ROUTES NOTEBOOK list the current clock comparison, measured journey and signed checkpoint entries. Read the chronometer at The Reference Library, the timetable at The Route Survey Archive, and the alibis at The Carriage Office - Entrance Hall. Compare the recorded clock with observatory time before allowing for the journey. A possible arrival does not identify either person. On Assisted and Detective the older timing records remain optional. Their district filing assignments never identify the murder scene.
 
 5. Getting around and meeting witnesses
 
@@ -155,9 +186,58 @@ Arrival: The Blackthorn Arrival Shelter
 
 To come back, use RETURN CARRIAGE at the district’s arrival office. You can investigate all four districts, regardless of the filing tabs on your papers.
 
-Witnesses move around. Check WITNESSES NOTEBOOK for their rounds and meeting places. At the tavern listed for that witness, use ARRANGE <surname> to leave a message, then WAIT <surname> until they arrive. Use FOLLOW <surname> to discuss your reference once they’re there. TALK <surname> starts an ordinary conversation; it doesn’t present the reference.
+Meeting a witness
+1. Open PURSUIT NOTEBOOK for the visitor or IDENTITY NOTEBOOK for the victim. Resume at the lead shown. Only an entry labelled “Starting contact” requires a visit to that contact and follow <surname> first. The contact’s reply names the paper’s office; the contact does not hold the paper.
+
+2. If the notebook names a paper and office, travel there and read it. An endorsement from the starting contact leads to the first paper; an endorsement from the witness leads to the returned paper and skips the meeting. If it names the witness instead, continue with the meeting steps below. Assisted may supply the witness’s endorsement for you.
+
+3. If the witness is already in the room with you, use FOLLOW <surname> straight away. You do not need ARRANGE or WAIT first. TALK <surname> is only ordinary conversation.
+
+4. If they are absent, check WITNESSES NOTEBOOK, travel to their meeting tavern and use ARRANGE <surname> there. This leaves a message; it does not bring them instantly.
+
+5. Stay at that tavern and send WAIT <surname> one command at a time until the reply says they have arrived. If the message is still waiting, repeat WAIT with the same surname. You do not need to arrange again or wait for a real-world clock.
+
+6. Reopen PURSUIT or IDENTITY, then FOLLOW <surname> to present that reference. If both trails lead to this witness, select the other notebook and present its reference too; both endorsements are kept. Arranging a meeting does not select a trail or record an observation.
+
+7. Travel to the office the witness names and read the referred paper with its trail selected. If you have both endorsements, reopen each notebook in turn and read its referred paper separately. New observations are added to the earlier ones.
+
+Reading witness papers
+Witness papers may be described as “sealbook paper.” Use the short name when reading them: READ SEALBOOK, not READ SEALBOOK PAPER. The same applies to the other witness papers; their commands are listed below.
+
+SIGHTINGS NOTEBOOK records where you last saw someone; it is not live tracking. An old client label or sighting does not prove they are still there. At a room on their round, EXAMINE <surname> checks actual presence. If the server says they are not here, use the meeting route. FIELDWORK NOTEBOOK now gives the full sequence in-game.
+
+Witness: Arthur Bell
+First paper: READ BAGGAGE
+Present the reference if needed: FOLLOW BELL
+Returned paper: READ VALISE
+
+Witness: Nell Hale
+First paper: READ GALLEY
+Present the reference if needed: FOLLOW HALE
+Returned paper: READ IMPRESSION
+
+Witness: Martha Pryce
+First paper: READ TALLY
+Present the reference if needed: FOLLOW PRYCE
+Returned paper: READ WRAPPING
+
+Witness: Ruth Mercer
+First paper: READ WARDBOOK
+Present the reference if needed: FOLLOW MERCER
+Returned paper: READ LINEN
+
+Witness: Isaac Rowe
+First paper: READ WAYBILL
+Present the reference if needed: FOLLOW ROWE
+Returned paper: READ SEALBOOK
 
 You can log out and come back without losing the case. Its records stay in the same places, even if you leave 221B. When you return, check your notebooks to pick up where you left off—there’s no need to reset. Keep an eye on your stamina, and leave yourself enough money for meals.
+
+Holmes has arranged the carriage fare; these journeys do not deduct money. The driver names your destination when you travel.
+
+The public cab round now calls at Railway Approach, Market Lane and Eastern Wharf. At a carriage office, use VISIT RAILWAY, VISIT MARKET or VISIT WHARF. RETURN CARRIAGE brings you back to the Baker Street office. These stops do not grant access to private case locations.
+
+At a pub, READ MENU explains the orders and EXAMINE MENU shows the local food. BUY FOOD serves one meal for 10ig and restores five stamina, up to your maximum. BUY DRINK or bare BUY ROUND serves one drink for 5ig and restores two stamina. These are personal servings; a round does not buy for everyone in the room.
 
 6. Keeping useful notes
 
@@ -168,14 +248,14 @@ What it tells you: The detail you can actually point to
 What it leaves open: Anything uncertain, missing or outside the source’s knowledge
 What to check next: Another source that could confirm or challenge it
 
-Keep separate notes for the visitor, victim, place, method, weapon, motive and deception. With times, note what happened and which clock or record the time came from. It’s fine to leave a question unanswered for now. Mark guesses as guesses so they don’t get mixed in with the facts.
+Keep separate notes for the visitor, victim, place, method, weapon, motive and deception. On Expert, note which clock each time came from and the shortest supported journey. Expert has a separate encounter-time heading: enter the corrected observatory time with TIME <HH:MM>. The older timing records in Assisted and Detective remain optional. Keep guesses distinct from signed facts.
 
 7. Present your case only when you are ready
 
-IMPORTANT — Finish investigating before you type PRESENT CASE
-Type PRESENT CASE at The Consulting Table when you’re ready to enter Holmes’s Private Study. Once inside, you can’t go back out for more evidence. Check ANSWERS NOTEBOOK and finish your investigation before going in.
+IMPORTANT — Check the paperwork before you present the case
+At The Consulting Table, PRESENT CASE checks the standard required records before admitting you to Holmes’s Private Study. If a record is missing, the message names it and leaves the case open. In the study, RETURN CASE takes you back to the consulting table with your findings and ledger entries intact. On Expert, the standard paperwork check also names any missing clock comparison, route survey or signed checkpoint entries. It does not reveal the corrected time.
 
-In the study, you’ll enter eight conclusions in the ledger. The commands below show the format; fill them in using the names and terms from your own case.
+The ledger has eight standard headings. Expert adds the encounter time as a ninth. The commands below show the format; fill them in using the names and terms from your own case.
 
 Conclusion: The murderer
 Entry command: SUSPECT <surname>
@@ -199,14 +279,70 @@ Conclusion: The supporting record (corroborating evidence)
 Entry command: EVIDENCE <record-key>
 
 Conclusion: The particular weapon or object
-Entry command: WEAPON <catalogue-key>
+Entry command: WEAPON <article-key>
 
-The evidence entry is for the record or wrapper you examined, not the weapon or a type of material. ANSWERS NOTEBOOK explains how to enter it.
+Conclusion: The encounter time (Expert only)
+Entry command: TIME <HH:MM> using corrected observatory time
 
-Check your entries with READ LEDGER and REVIEW LEDGER. An entry being accepted doesn’t mean the answer is correct. To change one, type its command again with your new answer.
+The evidence entry is the examined wrapper carrying the witnessed encounter reference, not the earlier demonstration, the weapon or a type of material. For the weapon, enter the article’s short key, such as WEAPON knife, not its drawer name or full description. The accepted-words reference below lists the choices without selecting your answers.
 
-IMPORTANT — SUBMIT LEDGER ends the case
-Check all eight entries before submitting. SUBMIT LEDGER ends the case and sends you back to the doorstep, even if your answers are wrong or incomplete. If you want a different difficulty next time, choose it before going back into 221B.
+READ LEDGER and REVIEW LEDGER read back what you entered; neither confirms it is correct. CHECK LEDGER lists missing standard records and blank headings. Away from the study, use CHECK NOTEBOOK for the same read-only checklist. If an Expert chronology record is missing, the check names its command and office and keeps the case open. To change an entry, type its command again with your new answer.
+
+IMPORTANT — The checklist is not a verdict
+SUBMIT LEDGER lists missing standard paperwork or blank headings without closing the case. Once those checks pass, submission is final: Holmes judges the reconstruction and sends you back to the doorstep on acceptance or rejection. The checklist does not mark answers or judge whether your independent evidence supports them. A wrong or insufficiently supported reconstruction still closes the case.
+
+Accepted answer words
+
+This is a command reference, not a solution. These are the primary names and terms the ledger accepts; some older aliases also exist. Choose the answer supported by your case. Use the spelling shown, without angle brackets. An accepted command only records your choice—it does not confirm that choice is correct.
+
+Command: SUSPECT or VICTIM
+Accepted primary terms: vale, crane, march, rook, shaw, reed, pike, north, vos
+
+Command: METHOD
+Accepted primary terms: poison, blade, impact, strangulation, gunshot, drowning, suffocation, fire
+
+Command: MOTIVE
+Accepted primary terms: revenge, jealousy, concealment, theft, blackmail, inheritance, ambition, sabotage, fanaticism, fraud, protection
+
+Command: THEORY
+Accepted primary terms: staging, substitution, clocktampering, forgery, footprintplanting, alibirelay, photographalteration, pagereplacement, sealreuse, falseentry, bellsplicing, witnesscoaching, residuetransfer, identityswap, routeconcealment
+
+Command: WEAPON
+Accepted primary terms: phial, flask, decanter, knife, razor, shears, cane, poker, paperweight, cord, scarf, strap, revolver, pistol, derringer, basin, trough, cistern, cushion, coverlet, pad, lantern, brazier, lamp
+
+Command: EVIDENCE
+Accepted primary terms: Ribbon Bundle, Clasped Portfolio, Sewn Booklet, Board Folder, String Packet, Canvas Roll, Marbled Case, Dispatch Wallet, Document Tube, Buttoned Pouch, Cloth Envelope, Guard Book, Expansion File, Strapped Folio, Archive Box
+
+Command: TIME (Expert only)
+Accepted primary terms: 10:00 through 11:00, in five-minute steps. Choose the time supported by the signed records.
+
+For example, METHOD impact records the method term, and WEAPON knife records the short article name. EVIDENCE Ribbon Bundle records a wrapper name with its space intact. These illustrate syntax only; none is a recommendation for your current case. For a deception term such as clocktampering, keep it as one word.
+
+Meeting place: Shuttered Parlour
+SCENE command: SCENE citywest
+
+Meeting place: Lodging Attic
+SCENE command: SCENE cityeast
+
+Meeting place: Bonded Strongroom
+SCENE command: SCENE riverwest
+
+Meeting place: Boathouse Loft
+SCENE command: SCENE rivereast
+
+Meeting place: West Bedchamber
+SCENE command: SCENE estatewest
+
+Meeting place: East Conservatory
+SCENE command: SCENE estateeast
+
+Meeting place: Watchman Shelter
+SCENE command: SCENE moorwest
+
+Meeting place: Old Signal Hut
+SCENE command: SCENE mooreast
+
+Identify the room from the scene investigation, then use its key above. A paper’s filing district, where you found it, or access to a bellbook does not identify the murder scene.
 
 8. Closing a case and starting another
 
@@ -231,30 +367,42 @@ What’s happening?: You can’t change difficulty
 What to try: Your case is already open. Finish it, or follow the reset instructions above to start over. Closing it will discard its findings.
 
 What’s happening?: Your identification observations are empty
-What to try: Read PURSUIT NOTEBOOK or IDENTITY NOTEBOOK, follow a reference and read the original at the office it names.
+What to try: Read PURSUIT NOTEBOOK or IDENTITY NOTEBOOK, follow a reference and read the original at the office it names. Other empty recalls now explain which papers they contain and how to begin collecting them.
+
+What’s happening?: You can’t find a paper at the starting contact’s office
+What to try: The contact holds the referral, not the paper. Reopen the relevant PURSUIT or IDENTITY notebook, use follow <surname> with that contact, then travel to the paper’s office named in the reply. FOLLOW presents a receipt; it does not move you.
 
 What’s happening?: You’re not getting a new lead
 What to try: Check your notebook, the person’s name, the paper’s exact name and where it’s kept. Showing someone a reference and reading the paper they send you to are two separate steps.
 
 What’s happening?: You can’t find a witness
-What to try: Look up their meeting place in WITNESSES NOTEBOOK, then arrange a meeting and wait at the right tavern. FOLLOW doesn’t move you there.
+What to try: If they are already present, FOLLOW with your selected reference; ARRANGE/WAIT are not required. Otherwise go to the meeting tavern in WITNESSES NOTEBOOK, ARRANGE there, then repeat WAIT there until arrival. Read the preceding paper first, and read the newly referred paper afterward. An already-endorsed reference skips the meeting.
 
 What’s happening?: You can’t read the specimen report
-What to try: Check EVIDENCE NOTEBOOK: have you read all seven medical reports, examined all 24 exhibits, collected the room observations and finished the material custody trail?
+What to try: Check EVIDENCE NOTEBOOK: have you recorded the opening medical report, reconciled the consultations, examined the exhibits, read the catalogue, collected the room observations and finished the material custody trail? Expert consultations need enough combined findings to settle the method; Assisted and Detective require all seven originals.
+
+What’s happening?: A register or bellbook won’t open
+What to try: On Expert, use the current references in TIMING NOTEBOOK; they contribute to the identification. Assisted and Detective retain the optional older survey and district registers. A filing refusal in those older records is not a clue to the murder scene.
+
+What’s happening?: The ledger won’t accept your wording
+What to try: Use the Accepted answer words reference. For a weapon, enter the short article key, not a drawer name. For evidence, enter the examined wrapper’s name. Recording a choice does not confirm it is correct.
 
 What’s happening?: A paper isn’t where you remember it
 What to try: Check the notebook for this case. Papers can be assigned to different offices in a new case, so an old location list—or another player’s—may send you to the wrong place.
 
-What’s happening?: You’re ready to enter the study, except for one question
-What to try: Answer it before using PRESENT CASE. You won’t be able to go back out for more evidence, and SUBMIT LEDGER will end the case.
+What’s happening?: The checklist reports a missing report or catalogue
+What to try: Use EXAMINE REPORT or READ REPORT at Watson’s office, and READ CATALOGUE at The Evidence Comparison Room. These are separate acknowledgements, even if you have every consultation, exhibit and specimen report.
+
+What’s happening?: You need more evidence after entering the study
+What to try: RETURN CASE reopens the investigation without discarding your findings or ledger entries. CHECK LEDGER lists missing standard paperwork, but a complete checklist does not certify your conclusions.
 
 If you’d like a nudge, try the separate Optional Hints guide. The hints get more specific as you go, but won’t name the culprit or walk you through a solution. In Assisted mode, you can also ask for help with HINTS NOTEBOOK.
 
 Something not working?
 Email NeveldamPuzzle@gmail.com with your difficulty, the room you’re in, the command you typed and what happened. A short piece of your log is useful too. Please leave out passwords and other login details, and keep case solutions out of public channels.
 
-This draft follows the Neveldam update dated 17 October 2026. Your server may not have that update yet. If something reads differently in-game, check the notebooks there and report anything that seems wrong.
+This guide covers the updated Neveldam investigation. If a command or response differs on the server you’re playing, include it when you report the issue.
 
 Optional hints are in Neveldam-Optional-Hints.txt and Neveldam-Optional-Hints.html.
 
-Draft for review, based on the Neveldam update dated 17 October 2026. Your server may not have that update yet. This guide doesn’t include a solution or instructions for an automated solver.
+Updated 22 November 2026 for Neveldam’s chronology and ledger rules. The command reference leaves the answers to your own investigation.
