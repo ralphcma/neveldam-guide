@@ -3,6 +3,19 @@ Holmes's London Casebook and Watson's ten stories, without giving away the answe
 Updated 1 December 2026 - London Casebook 1.1 and Watson's stories edition.
 Website: https://ralphcma.github.io/neveldam-guide/
 
+WHAT'S NEW IN NEVELDAM
+======================
+
+After some thought, I decided Neveldam needed a change to the puzzle, so I did what any rational person would do: I expanded it. There are now ten stories drawn from Doyle's original novels and short stories, each with some changes here and there to make it truly unique. I also rewrote the original casebook, expanded the map and cleaned things up to make it all far less overwhelming.
+
+  * Ten stories, drawn at random. BEGIN STORY assigns you one of the ten. Once you've completed all ten, they're all replayable, and every replay is a new case.
+
+  * A title for your first story. Completing one story still awards a title, but who would really want to stop there?
+
+  * The register remembers. It records which difficulty you completed each case on.
+
+  * The London Casebook, rewritten. It's still a challenge, even if it's slightly easier than before.
+
 1. YOUR FIRST FIVE MINUTES
 ==========================
 
