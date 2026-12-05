@@ -184,6 +184,8 @@ On Assisted and Detective, you can correct a wrong heading and present again. On
 
   * Finishing a story clears its answers. Your next attempt at it is a different case.
 
+  * Keepsakes from the first investigation. If you played the original Neveldam case, you may still carry a journal (your old inquiry journal) and a summons (Holmes's letter calling you to the case). They're keepsakes now: READ JOURNAL or EXAMINE SUMMONS to look them over. They play no part in today's cases. If you'd rather not keep them, DISCARD JOURNAL and DISCARD SUMMONS remove them for good.
+
 9. COMMAND REFERENCE
 ====================
 
@@ -218,6 +220,8 @@ On Assisted and Detective, you can correct a wrong heading and present again. On
   RESTART CASEBOOK / RESTART STORY - A fresh case at the same level
 
   READ REGISTER - On the doorstep: every case you've solved, and at which levels
+
+  DISCARD JOURNAL / DISCARD SUMMONS - Anywhere: removes a keepsake from the first investigation, for good
 
 10. IF YOU'RE STUCK
 ===================
