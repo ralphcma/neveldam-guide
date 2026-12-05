@@ -16,6 +16,8 @@ After some thought, I decided Neveldam needed a change to the puzzle, so I did w
 
   * The London Casebook, rewritten. It's still a challenge, even if it's slightly easier than before.
 
+  * Keepsakes from the first case. If you still carry the journal and summons from the original investigation, they're yours to keep. READ JOURNAL or EXAMINE SUMMONS to look them over, or DISCARD JOURNAL and DISCARD SUMMONS if you'd rather let them go.
+
 1. YOUR FIRST FIVE MINUTES
 ==========================
 
