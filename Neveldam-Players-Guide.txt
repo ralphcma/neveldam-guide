@@ -1,6 +1,6 @@
 NEVELDAM: A PLAYER'S FIELD GUIDE
 Holmes's London Casebook and Watson's ten stories, without giving away the answers.
-Updated 1 December 2026 - London Casebook 1.1 and Watson's stories edition.
+Updated 5 December 2026 - London Casebook 1.1 and Watson's stories edition.
 Website: https://ralphcma.github.io/neveldam-guide/
 
 WHAT'S NEW IN NEVELDAM
@@ -244,4 +244,4 @@ Every case is drawn afresh, so answers from someone else's case, or from your ow
 
 Something not working? Email NeveldamPuzzle@gmail.com with the case, your level, the room you're in, the command you typed and what happened. A short piece of your log is useful too. Please leave out passwords and other login details, and keep case answers out of public channels.
 
-Updated 1 December 2026 for the London Casebook 1.1 and Watson's ten stories. The command reference leaves the answers to your own investigation. If a command or response differs on the server you're playing, include it when you report the issue.
+Updated 5 December 2026 for the London Casebook 1.1 and Watson's ten stories. The command reference leaves the answers to your own investigation. If a command or response differs on the server you're playing, include it when you report the issue.

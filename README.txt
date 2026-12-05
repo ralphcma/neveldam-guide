@@ -14,7 +14,7 @@ Published files:
   Neveldam-Players-Guide.txt   Plain-text player guide
   .nojekyll                    Serve these prebuilt files without Jekyll
 
-Guide updated 1 December 2026, based on the Neveldam release of 1 December
+Guide updated 5 December 2026, based on the Neveldam release of 1 December
 2026 (Neveldam-12012026: London Casebook 1.1, Watson's ten stories, the
 notebook, register, DRIVE and clue colours). It replaces the guide and
 optional hints for the earlier single Neveldam investigation, which that
