@@ -1,7 +1,8 @@
 NEVELDAM PLAYER GUIDE
 
 A player-facing guide to Neveldam in Federation 2: Holmes's London Casebook
-and Watson's ten stories. It also hosts the guide to the Tempest calibration.
+and Watson's ten stories. The Tempest calibration guide is at
+https://ralphcma.github.io/tempest-guide/
 
 Website: https://ralphcma.github.io/neveldam-guide/
 
@@ -12,8 +13,7 @@ the guide names no answers. A plain-text edition is also available.
 Published files:
   index.html                   Main player guide
   Neveldam-Players-Guide.txt   Plain-text player guide
-  tempest.html                 Tempest calibration guide
-  Tempest-Players-Guide.txt    Plain-text Tempest guide
+  tempest.html                 Redirect to the Tempest guide's new site
   .nojekyll                    Serve these prebuilt files without Jekyll
 
 Guide updated 5 December 2026, based on the Neveldam release of 1 December

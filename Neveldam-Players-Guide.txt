@@ -18,7 +18,7 @@ After some thought, I decided Neveldam needed a change to the puzzle, so I did w
 
   * Keepsakes from the first case. If you still carry the journal and summons from the original investigation, they're yours to keep. READ JOURNAL or EXAMINE SUMMONS to look them over, or DISCARD JOURNAL and DISCARD SUMMONS if you'd rather let them go.
 
-  * New on Tempest: the storm calibration. Elsewhere in Serenity, a new puzzle sends you across five worlds to settle the Tempest storm, with three different endings. See the Tempest guide: https://ralphcma.github.io/neveldam-guide/tempest.html
+  * New on Tempest: the storm calibration. Elsewhere in Serenity, a new puzzle sends you across five worlds to settle the Tempest storm, with three different endings. See the Tempest guide: https://ralphcma.github.io/tempest-guide/
 
 1. YOUR FIRST FIVE MINUTES
 ==========================
